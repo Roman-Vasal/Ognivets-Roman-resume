@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Резюме — Роман Огнівець. Спеціаліст із продажу та менеджменту, екскурсовод."
+    />
+    <title>Роман Огнівець — Резюме</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["DM Sans", "system-ui", "sans-serif"],
+              display: ["Outfit", "system-ui", "sans-serif"],
+            },
+            colors: {
+              ink: {
+                950: "#050608",
+                900: "#0a0c10",
+                800: "#12151c",
+                700: "#1a1e28",
+              },
+              accent: {
+                DEFAULT: "#22d3ee",
+                muted: "#0891b2",
+                glow: "rgba(34, 211, 238, 0.15)",
+              },
+            },
+            boxShadow: {
+              card: "0 0 0 1px rgba(255,255,255,0.06), 0 18px 50px -24px rgba(0,0,0,0.75)",
+              "card-hover":
+                "0 0 0 1px rgba(34,211,238,0.25), 0 24px 60px -20px rgba(34,211,238,0.12)",
+            },
+            animation: {
+              "fade-up": "fadeUp 0.7s ease-out forwards",
+            },
+            keyframes: {
+              fadeUp: {
+                "0%": { opacity: "0", transform: "translateY(16px)" },
+                "100%": { opacity: "1", transform: "translateY(0)" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Outfit:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        color-scheme: dark;
+      }
+      .hover-lift {
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+          box-shadow 0.35s ease, border-color 0.35s ease;
+      }
+      .hover-lift:hover {
+        transform: translateY(-3px);
+      }
+      .btn-glow {
+        transition: transform 0.3s ease, box-shadow 0.3s ease,
+          background-color 0.3s ease, border-color 0.3s ease;
+      }
+      .btn-glow:hover {
+        transform: translateY(-2px) scale(1.01);
+        box-shadow: 0 12px 40px -12px rgba(34, 211, 238, 0.35);
+      }
+      .btn-glow:active {
+        transform: translateY(0) scale(0.99);
+      }
+      #copy-tooltip {
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-ink-950 text-zinc-300 antialiased selection:bg-accent/30 selection:text-white"
+  >
+    <!-- subtle grid bg -->
+    <div
+      class="pointer-events-none fixed inset-0 -z-10 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:64px_64px] opacity-40"
+    ></div>
+    <div
+      class="pointer-events-none fixed inset-0 -z-10 bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(34,211,238,0.12),transparent)]"
+    ></div>
+
+    <header
+      class="sticky top-0 z-50 border-b border-white/[0.06] bg-ink-950/80 backdrop-blur-xl"
+    >
+      <div
+        class="mx-auto flex max-w-5xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:py-4 sm:px-6 lg:px-8"
+      >
+        <div class="flex items-center justify-between gap-3">
+          <a href="#" class="group flex min-w-0 items-center gap-2">
+            <span
+              class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-white/10 bg-white/[0.03] text-accent transition-colors group-hover:border-accent/40"
+            >
+              <i data-lucide="sparkles" class="h-4 w-4"></i>
+            </span>
+            <span
+              class="truncate font-display text-sm font-semibold tracking-tight text-white sm:text-base"
+              >Р. Огнівець</span
+            >
+          </a>
+          <a
+            href="#contact"
+            class="shrink-0 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs font-semibold text-white transition hover:border-accent/40 hover:bg-accent/10 sm:hidden"
+            >Контакти</a
+          >
+        </div>
+        <nav
+          class="-mx-1 flex flex-nowrap items-center gap-1 overflow-x-auto pb-0.5 text-xs font-medium text-zinc-400 sm:mx-0 sm:gap-8 sm:overflow-visible sm:text-sm"
+          style="-webkit-overflow-scrolling: touch"
+        >
+          <a
+            href="#hero"
+            class="shrink-0 rounded-full px-3 py-1.5 transition hover:bg-white/[0.06] hover:text-white"
+            >Головна</a
+          >
+          <a
+            href="#experience"
+            class="shrink-0 rounded-full px-3 py-1.5 transition hover:bg-white/[0.06] hover:text-white"
+            >Досвід</a
+          >
+          <a
+            href="#skills"
+            class="shrink-0 rounded-full px-3 py-1.5 transition hover:bg-white/[0.06] hover:text-white"
+            >Навички</a
+          >
+          <a
+            href="#contact"
+            class="hidden shrink-0 rounded-full border border-white/10 bg-white/[0.04] px-4 py-1.5 text-white transition hover:border-accent/40 hover:bg-accent/10 sm:inline-block"
+            >Контакти</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section
+        id="hero"
+        class="relative mx-auto max-w-5xl px-4 pb-16 pt-12 sm:px-6 sm:pb-24 sm:pt-16 lg:px-8"
+      >
+        <div class="animate-fade-up opacity-0" style="animation-delay: 0.05s">
+          <p
+            class="mb-4 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs font-medium uppercase tracking-widest text-zinc-500"
+          >
+            <i data-lucide="map-pin" class="h-3.5 w-3.5 text-accent"></i>
+            Україна
+          </p>
+          <h1
+            class="font-display text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl"
+          >
+            Роман Огнівець
+          </h1>
+          <p
+            class="mt-4 max-w-2xl text-lg leading-relaxed text-zinc-400 sm:text-xl"
+          >
+            Спеціаліст із продажу та менеджменту
+            <span class="text-zinc-600">|</span> Екскурсовод
+          </p>
+          <p class="mt-6 max-w-xl text-sm leading-relaxed text-zinc-500 sm:text-base">
+            Працюю з людьми та продуктом: від консультації в торгівлі до живих екскурсій.
+            Розвиваюсь у відеомонтажі, CRM та англійській мові.
+          </p>
+
+          <!-- Hero contact block -->
+          <div
+            class="mt-10 rounded-2xl border border-white/[0.08] bg-ink-900/60 p-6 shadow-card backdrop-blur-sm hover-lift sm:p-8"
+          >
+            <div class="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <h2 class="font-display text-lg font-semibold text-white">
+                  Звʼязатися
+                </h2>
+                <p class="text-sm text-zinc-500">
+                  Оберіть зручний канал — відповім якнайшвидше.
+                </p>
+              </div>
+              <button
+                type="button"
+                id="copy-email-hero"
+                class="group relative mt-2 inline-flex items-center justify-center gap-2 self-start rounded-xl border border-white/10 bg-white/[0.04] px-4 py-2.5 text-sm font-medium text-white btn-glow sm:mt-0"
+              >
+                <i data-lucide="copy" class="h-4 w-4 text-accent"></i>
+                Скопіювати email
+                <span
+                  id="copy-tooltip-hero"
+                  class="pointer-events-none absolute -top-10 left-1/2 hidden -translate-x-1/2 whitespace-nowrap rounded-lg bg-accent px-3 py-1.5 text-xs font-semibold text-ink-950 shadow-lg"
+                  >Скопійовано!</span
+                >
+              </button>
+            </div>
+            <div class="grid gap-3 sm:grid-cols-2">
+              <a
+                href="tel:+380981335235"
+                class="flex items-center gap-4 rounded-xl border border-white/[0.08] bg-ink-800/80 p-4 text-left btn-glow hover:border-accent/30"
+              >
+                <span
+                  class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-accent/10 text-accent"
+                >
+                  <i data-lucide="phone" class="h-6 w-6"></i>
+                </span>
+                <span>
+                  <span class="block font-display font-semibold text-white"
+                    >Зателефонувати</span
+                  >
+                  <span class="text-xs text-zinc-500">+380 98 133 52 35</span>
+                </span>
+              </a>
+              <a
+                href="https://t.me/Vasal_joj"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center gap-4 rounded-xl border border-white/[0.08] bg-ink-800/80 p-4 text-left btn-glow hover:border-accent/30"
+              >
+                <span
+                  class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-accent/10 text-accent"
+                >
+                  <i data-lucide="send" class="h-6 w-6"></i>
+                </span>
+                <span>
+                  <span class="block font-display font-semibold text-white"
+                    >Написати у Telegram</span
+                  >
+                  <span class="text-xs text-zinc-500">@Vasal_joj</span>
+                </span>
+              </a>
+              <a
+                href="mailto:romanforgot498@gmail.com"
+                class="flex items-center gap-4 rounded-xl border border-white/[0.08] bg-ink-800/80 p-4 text-left btn-glow hover:border-accent/30"
+              >
+                <span
+                  class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-accent/10 text-accent"
+                >
+                  <i data-lucide="mail" class="h-6 w-6"></i>
+                </span>
+                <span>
+                  <span class="block font-display font-semibold text-white"
+                    >Надіслати Email</span
+                  >
+                  <span class="text-xs text-zinc-500">romanforgot498@gmail.com</span>
+                </span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/roman-ohnivets-744b19263/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn — профіль Романа Огнівця"
+                class="flex items-center gap-4 rounded-xl border border-white/[0.08] bg-ink-800/80 p-4 text-left btn-glow hover:border-accent/30"
+              >
+                <span
+                  class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-accent/10 text-accent"
+                >
+                  <svg
+                    class="h-6 w-6"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                    />
+                  </svg>
+                </span>
+                <span>
+                  <span class="block font-display font-semibold text-white">LinkedIn</span>
+                  <span class="text-xs text-zinc-500">roman-ohnivets-744b19263</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section
+        id="experience"
+        class="border-t border-white/[0.06] bg-ink-900/40 py-16 sm:py-24"
+      >
+        <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <h2 class="font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+                Досвід
+              </h2>
+              <p class="mt-2 max-w-lg text-zinc-500">
+                Хронологія ролей та саморозвитку.
+              </p>
+            </div>
+            <div class="flex items-center gap-2 text-sm text-zinc-500">
+              <i data-lucide="briefcase" class="h-4 w-4 text-accent"></i>
+              Професійний шлях
+            </div>
+          </div>
+
+          <ol class="relative space-y-0 border-l border-white/10 pl-8 sm:pl-10">
+            <li class="relative pb-12 last:pb-0">
+              <span
+                class="absolute -left-[9px] top-1.5 flex h-[18px] w-[18px] items-center justify-center rounded-full border-2 border-accent bg-ink-950 shadow-[0_0_12px_rgba(34,211,238,0.45)]"
+              ></span>
+              <article
+                class="rounded-2xl border border-white/[0.08] bg-ink-800/50 p-6 shadow-card hover-lift hover:shadow-card-hover sm:p-8"
+              >
+                <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+                  <div>
+                    <h3 class="font-display text-xl font-semibold text-white">
+                      Екскурсовод
+                    </h3>
+                    <p class="mt-1 text-accent">«Добрий Тур»</p>
+                  </div>
+                  <span
+                    class="inline-flex w-fit items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs font-medium text-zinc-400"
+                  >
+                    <i data-lucide="calendar" class="h-3.5 w-3.5"></i>
+                    2024 — 2026
+                  </span>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed text-zinc-400">
+                  Супровід груп, презентація маршрутів, комунікація з гостями та організація
+                  позитивного досвіду подорожі.
+                </p>
+              </article>
+            </li>
+            <li class="relative pb-12 last:pb-0">
+              <span
+                class="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full border border-white/20 bg-zinc-600"
+              ></span>
+              <article
+                class="rounded-2xl border border-white/[0.08] bg-ink-800/50 p-6 shadow-card hover-lift hover:shadow-card-hover sm:p-8"
+              >
+                <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+                  <div>
+                    <h3 class="font-display text-xl font-semibold text-white">
+                      Продавець-консультант
+                    </h3>
+                    <p class="mt-1 text-zinc-400">«Епіцентр К»</p>
+                  </div>
+                  <span
+                    class="inline-flex w-fit items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs font-medium text-zinc-400"
+                  >
+                    <i data-lucide="calendar" class="h-3.5 w-3.5"></i>
+                    2023
+                  </span>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed text-zinc-400">
+                  Консультації клієнтів, робота з асортиментом, супровід покупки та розвиток
+                  навичок продажів у динамічному ритейлі.
+                </p>
+              </article>
+            </li>
+            <li class="relative">
+              <span
+                class="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full border border-white/20 bg-zinc-600"
+              ></span>
+              <article
+                class="rounded-2xl border border-white/[0.08] bg-ink-800/50 p-6 shadow-card hover-lift hover:shadow-card-hover sm:p-8"
+              >
+                <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+                  <div>
+                    <h3 class="font-display text-xl font-semibold text-white">
+                      Саморозвиток
+                    </h3>
+                    <p class="mt-1 text-zinc-400">Особисті проєкти та навчання</p>
+                  </div>
+                  <span
+                    class="inline-flex w-fit items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs font-medium text-zinc-400"
+                  >
+                    <i data-lucide="trending-up" class="h-3.5 w-3.5"></i>
+                    Постійно
+                  </span>
+                </div>
+                <ul class="mt-4 space-y-2 text-sm text-zinc-400">
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="film" class="h-4 w-4 shrink-0 text-accent"></i>
+                    Відеомонтаж (Adobe Premiere Pro / After Effects)
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="database" class="h-4 w-4 shrink-0 text-accent"></i>
+                    CRM-системи та організація роботи з клієнтами
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i data-lucide="languages" class="h-4 w-4 shrink-0 text-accent"></i>
+                    Англійська мова
+                  </li>
+                </ul>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Education + Skills -->
+      <section id="skills" class="py-16 sm:py-24">
+        <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-10 lg:grid-cols-12 lg:gap-12">
+            <div class="lg:col-span-4">
+              <h2 class="font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+                Освіта
+              </h2>
+              <div
+                class="mt-6 rounded-2xl border border-white/[0.08] bg-ink-900/60 p-6 shadow-card hover-lift hover:shadow-card-hover"
+              >
+                <div class="flex items-start gap-4">
+                  <span
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent/10 text-accent"
+                  >
+                    <i data-lucide="graduation-cap" class="h-5 w-5"></i>
+                  </span>
+                  <div>
+                    <p class="font-display font-semibold text-white">ЛНТУ</p>
+                    <p class="mt-1 text-sm leading-relaxed text-zinc-400">
+                      Будівництво та цивільна інженерія
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-8">
+              <h2 class="font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+                Навички
+              </h2>
+              <p class="mt-2 text-zinc-500">
+                Інструменти та компетенції, які застосовую щодня.
+              </p>
+              <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                <div
+                  class="group rounded-2xl border border-white/[0.08] bg-ink-800/40 p-5 shadow-card hover-lift hover:shadow-card-hover"
+                >
+                  <div class="flex items-center gap-3">
+                    <span
+                      class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent transition group-hover:bg-accent/20"
+                    >
+                      <i data-lucide="layout-dashboard" class="h-5 w-5"></i>
+                    </span>
+                    <h3 class="font-display font-semibold text-white">CRM</h3>
+                  </div>
+                  <p class="mt-3 text-sm text-zinc-500">
+                    Ведення бази, етапи угоди, контроль комунікацій.
+                  </p>
+                </div>
+                <div
+                  class="group rounded-2xl border border-white/[0.08] bg-ink-800/40 p-5 shadow-card hover-lift hover:shadow-card-hover"
+                >
+                  <div class="flex items-center gap-3">
+                    <span
+                      class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent transition group-hover:bg-accent/20"
+                    >
+                      <i data-lucide="messages-square" class="h-5 w-5"></i>
+                    </span>
+                    <h3 class="font-display font-semibold text-white">Переговори</h3>
+                  </div>
+                  <p class="mt-3 text-sm text-zinc-500">
+                    Пошук спільних рішень і робота з запереченнями.
+                  </p>
+                </div>
+                <div
+                  class="group rounded-2xl border border-white/[0.08] bg-ink-800/40 p-5 shadow-card hover-lift hover:shadow-card-hover"
+                >
+                  <div class="flex items-center gap-3">
+                    <span
+                      class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent transition group-hover:bg-accent/20"
+                    >
+                      <i data-lucide="shopping-bag" class="h-5 w-5"></i>
+                    </span>
+                    <h3 class="font-display font-semibold text-white">Продажі</h3>
+                  </div>
+                  <p class="mt-3 text-sm text-zinc-500">
+                    Консультація, презентація цінності, супровід угоди.
+                  </p>
+                </div>
+                <div
+                  class="group rounded-2xl border border-white/[0.08] bg-ink-800/40 p-5 shadow-card hover-lift hover:shadow-card-hover"
+                >
+                  <div class="flex items-center gap-3">
+                    <span
+                      class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent transition group-hover:bg-accent/20"
+                    >
+                      <i data-lucide="clapperboard" class="h-5 w-5"></i>
+                    </span>
+                    <h3 class="font-display font-semibold text-white">
+                      Premiere Pro / After Effects
+                    </h3>
+                  </div>
+                  <p class="mt-3 text-sm text-zinc-500">
+                    Монтаж, динаміка кадру, базові ефекти та графіка.
+                  </p>
+                </div>
+                <div
+                  class="group rounded-2xl border border-white/[0.08] bg-ink-800/40 p-5 shadow-card hover-lift hover:shadow-card-hover sm:col-span-2"
+                >
+                  <div class="flex items-center gap-3">
+                    <span
+                      class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent/10 text-accent transition group-hover:bg-accent/20"
+                    >
+                      <i data-lucide="globe" class="h-5 w-5"></i>
+                    </span>
+                    <h3 class="font-display font-semibold text-white">
+                      Англійська мова
+                    </h3>
+                    <span
+                      class="ml-auto rounded-full border border-accent/30 bg-accent/10 px-2.5 py-0.5 text-xs font-medium text-accent"
+                      >Intermediate</span
+                    >
+                  </div>
+                  <p class="mt-3 text-sm text-zinc-500">
+                    Розуміння професійних та побутових тем, постійна практика.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact footer -->
+      <section
+        id="contact"
+        class="border-t border-white/[0.06] bg-gradient-to-b from-ink-900/80 to-ink-950 py-16 sm:py-24"
+      >
+        <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div class="text-center">
+            <h2 class="font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+              Контакти
+            </h2>
+            <p class="mx-auto mt-3 max-w-md text-zinc-500">
+              Готовий до нових проєктів і співпраці. Напишіть — обговоримо деталі.
+            </p>
+          </div>
+
+          <div
+            class="mx-auto mt-10 max-w-3xl rounded-2xl border border-white/[0.08] bg-ink-900/70 p-6 shadow-card backdrop-blur-sm hover-lift sm:p-10"
+          >
+            <div class="mb-8 flex flex-col items-center justify-between gap-4 sm:flex-row">
+              <p class="text-sm text-zinc-500">
+                Швидкий доступ до всіх каналів звʼязку.
+              </p>
+              <button
+                type="button"
+                id="copy-email-footer"
+                class="group relative inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-2.5 text-sm font-medium text-white btn-glow"
+              >
+                <i data-lucide="copy" class="h-4 w-4 text-accent"></i>
+                Скопіювати email
+                <span
+                  id="copy-tooltip-footer"
+                  class="pointer-events-none absolute -top-10 left-1/2 hidden -translate-x-1/2 whitespace-nowrap rounded-lg bg-accent px-3 py-1.5 text-xs font-semibold text-ink-950 shadow-lg"
+                  >Скопійовано!</span
+                >
+              </button>
+            </div>
+            <div class="grid gap-3 sm:grid-cols-2">
+              <a
+                href="tel:+380981335235"
+                class="flex min-h-[4.5rem] items-center justify-center gap-3 rounded-xl border border-white/[0.1] bg-ink-800/90 px-5 py-4 text-center font-display text-base font-semibold text-white btn-glow hover:border-accent/35 sm:min-h-[5rem] sm:text-lg"
+              >
+                <i data-lucide="phone" class="h-6 w-6 shrink-0 text-accent"></i>
+                Зателефонувати
+              </a>
+              <a
+                href="https://t.me/Vasal_joj"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex min-h-[4.5rem] items-center justify-center gap-3 rounded-xl border border-white/[0.1] bg-ink-800/90 px-5 py-4 text-center font-display text-base font-semibold text-white btn-glow hover:border-accent/35 sm:min-h-[5rem] sm:text-lg"
+              >
+                <i data-lucide="send" class="h-6 w-6 shrink-0 text-accent"></i>
+                Написати у Telegram
+              </a>
+              <a
+                href="mailto:romanforgot498@gmail.com"
+                class="flex min-h-[4.5rem] items-center justify-center gap-3 rounded-xl border border-white/[0.1] bg-ink-800/90 px-5 py-4 text-center font-display text-base font-semibold text-white btn-glow hover:border-accent/35 sm:min-h-[5rem] sm:text-lg"
+              >
+                <i data-lucide="mail" class="h-6 w-6 shrink-0 text-accent"></i>
+                Надіслати Email
+              </a>
+              <a
+                href="https://www.linkedin.com/in/roman-ohnivets-744b19263/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn — профіль Романа Огнівця"
+                class="flex min-h-[4.5rem] items-center justify-center gap-3 rounded-xl border border-white/[0.1] bg-ink-800/90 px-5 py-4 text-center font-display text-base font-semibold text-white btn-glow hover:border-accent/35 sm:min-h-[5rem] sm:text-lg"
+              >
+                <svg
+                  class="h-6 w-6 shrink-0 text-accent"
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                  />
+                </svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <footer class="mt-16 border-t border-white/[0.06] pt-10 text-center">
+            <p class="text-sm text-zinc-600">
+              © <span id="year"></span> Роман Огнівець. Зроблено з Tailwind CSS та Lucide.
+            </p>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script>
+      lucide.createIcons();
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      const EMAIL = "romanforgot498@gmail.com";
+
+      function setupCopy(buttonId, tooltipId) {
+        const btn = document.getElementById(buttonId);
+        const tip = document.getElementById(tooltipId);
+        let t;
+        btn.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(EMAIL);
+          } catch {
+            const ta = document.createElement("textarea");
+            ta.value = EMAIL;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          tip.classList.remove("hidden");
+          clearTimeout(t);
+          t = setTimeout(() => tip.classList.add("hidden"), 2000);
+        });
+      }
+      setupCopy("copy-email-hero", "copy-tooltip-hero");
+      setupCopy("copy-email-footer", "copy-tooltip-footer");
+    </script>
+  </body>
+</html>
